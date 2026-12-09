@@ -10,8 +10,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/phoebis-project/phoebis-companion.git",
-        "ref": "0.1.1",
-        "sha": "d0e9b7a6aac0c6c983b60dee669cced76cae92bf"
+        "ref": "0.2.0",
+        "sha": "b0c8417190e1c1150101b89d7962f2939268a8e0"
       },
       "description": "Reports a session and its agents to Phoebis Router and gives the model the pool's allowance"
     }
